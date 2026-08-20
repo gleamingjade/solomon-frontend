@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *)); /* 적용 조건식. */
+
+/* 선택자 root로 잡아서 전역으로 변수 사용함. */
+:root {
+  --background: oklch(1 0 0); /* css 커스텀 프로퍼티 선언 문법임. --${var name}. */
+  --foreground: oklch(0.2 0 0);
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  --border: oklch(0.9 0 0);
+  --sidebar: oklch(0.97 0 0);
+  --accent: oklch(0.55 0.2 280);
+  --accent-foreground: oklch(1 0 0);
+}
+
+.dark {
+  --background: oklch(0.19 0 0);
+  --foreground: oklch(0.94 0 0);
+  --muted: oklch(0.26 0 0);
+  --muted-foreground: oklch(0.66 0 0);
+  --border: oklch(0.3 0 0);
+  --sidebar: oklch(0.15 0 0);
+  --accent: oklch(0.7 0.17 280);
+  --accent-foreground: oklch(0.15 0 0);
+}
+
+/* Tailwind v4에서는 --color-${color name} 형태의 테마 변수를 만들면 Tailwind의 색상 유틸리티를 생성하는 데 사용. */
+@theme inline {
+  --color-background: var(--background); /* css 변수 읽는 문법임. var(--${var name}). */
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-sidebar: var(--sidebar);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+}
+
+body {
+  margin: 0;
+  color-scheme: light dark; /* 브라우저한테 내 사이트 모드 뭐 있는지 알려주는 역할, 별 거 아님. */
+}
+
+#root {
+  min-height: 100svh; /* 모바일 브라우저의 주소창과 툴바가 모두 표시된 상태(가장 작은 화면 영역)를 기준으로 전체 높이(100%). */
+}
