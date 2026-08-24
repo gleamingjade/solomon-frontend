@@ -1,4 +1,4 @@
-import { MessageSquarePlus } from 'lucide-react'
+import { MessageSquarePlus } from 'lucide-react';
 
 export function HomeScreen() {
   return (
@@ -12,5 +12,5 @@ export function HomeScreen() {
         채팅 생성하기
       </button>
     </div>
-  )
+  );
 }

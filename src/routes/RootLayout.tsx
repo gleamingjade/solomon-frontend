@@ -1,21 +1,21 @@
-import {Outlet} from 'react-router-dom'
-import {Sidebar} from '../components/layout/Sidebar'
-import {MobileTopBar} from '../components/layout/MobileTopBar'
+import { Outlet } from 'react-router-dom';
+import { Sidebar } from '../components/layout/Sidebar';
+import { MobileTopBar } from '../components/layout/MobileTopBar';
 
 export function RootLayout() {
-    return (
-        <div className="flex h-svh bg-background text-foreground">
-            {/* 사이드바 일단 가로로 차지. */}
-            <Sidebar/>
-            {/* 나머지 채팅 영역. min-w-0으로 줄어듦 허용. */}
-            <div className="flex min-w-0 flex-1 flex-col">
-                <MobileTopBar/>
-                <main className="min-h-0 flex-1">
-                    <Outlet/>
-                </main>
-            </div>
-        </div>
-    )
+  return (
+    <div className="flex h-svh bg-background text-foreground">
+      {/* 사이드바 일단 가로로 차지. */}
+      <Sidebar />
+      {/* 나머지 채팅 영역. min-w-0으로 줄어듦 허용. */}
+      <div className="flex min-w-0 flex-1 flex-col">
+        <MobileTopBar />
+        <main className="min-h-0 flex-1">
+          <Outlet />
+        </main>
+      </div>
+    </div>
+  );
 }
 
 /*

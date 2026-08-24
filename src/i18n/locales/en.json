@@ -1,0 +1,43 @@
+{
+  "auth": {
+    "divider": "or",
+    "google": "Continue with Google",
+    "kakao": "Continue with Kakao"
+  },
+  "login": {
+    "subtitle": "Sign in to continue",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailRequired": "Please enter your email.",
+    "emailInvalid": "Please enter a valid email address.",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "********",
+    "passwordRequired": "Please enter your password.",
+    "invalidCredentials": "Incorrect email or password.",
+    "oauthFailed": "Social login failed. Please try again.",
+    "submit": "Sign in",
+    "submitting": "Signing in...",
+    "noAccountPrompt": "Don't have an account?",
+    "signUpLink": "Sign up"
+  },
+  "signup": {
+    "subtitle": "Create a new account",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailRequired": "Please enter your email.",
+    "emailInvalid": "Please enter a valid email address.",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "At least 8 characters",
+    "passwordTooShort": "Password must be at least 8 characters.",
+    "confirmPasswordLabel": "Confirm password",
+    "confirmPasswordPlaceholder": "********",
+    "confirmPasswordRequired": "Please re-enter your password.",
+    "passwordMismatch": "Passwords do not match.",
+    "emailTaken": "This email is already registered.",
+    "failed": "Sign up failed.",
+    "submit": "Sign up",
+    "submitting": "Signing up...",
+    "haveAccountPrompt": "Already have an account?",
+    "loginLink": "Sign in"
+  }
+}

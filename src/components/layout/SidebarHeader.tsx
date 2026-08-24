@@ -1,9 +1,9 @@
-import { NavLink } from 'react-router-dom'
-import { Home, Scale } from 'lucide-react'
-import { cn } from '../../lib/utils'
+import { NavLink } from 'react-router-dom';
+import { Home, Scale } from 'lucide-react';
+import { cn } from '../../lib/utils';
 
 interface SidebarHeaderProps {
-  onNavigate?: () => void
+  onNavigate?: () => void;
 }
 
 export function SidebarHeader({ onNavigate }: SidebarHeaderProps) {
@@ -28,5 +28,5 @@ export function SidebarHeader({ onNavigate }: SidebarHeaderProps) {
         Home
       </NavLink>
     </div>
-  )
+  );
 }

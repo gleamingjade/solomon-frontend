@@ -1,12 +1,17 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
-import { cn } from '../../lib/utils'
+import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { cn } from '../../lib/utils';
 
 interface IconButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  icon: ReactNode
-  label: string
+  icon: ReactNode;
+  label: string;
 }
 
-export function IconButton({ icon, label, className, ...props }: IconButtonProps) {
+export function IconButton({
+  icon,
+  label,
+  className,
+  ...props
+}: IconButtonProps) {
   return (
     <button
       type="button"
@@ -20,5 +25,5 @@ export function IconButton({ icon, label, className, ...props }: IconButtonProps
     >
       {icon}
     </button>
-  )
+  );
 }

@@ -1,9 +1,11 @@
-import { useParams } from 'react-router-dom'
-import { useChatStore } from '../stores/useChatStore'
+import { useParams } from 'react-router-dom';
+import { useChatStore } from '../stores/useChatStore';
 
 export function ChatScreen() {
-  const { chatId } = useParams()
-  const chat = useChatStore((state) => state.chats.find((c) => c.id === chatId))
+  const { chatId } = useParams();
+  const chat = useChatStore((state) =>
+    state.chats.find((c) => c.id === chatId),
+  );
 
   return (
     <div className="flex h-full flex-col">
@@ -16,5 +18,5 @@ export function ChatScreen() {
         채팅 UI는 다음 단계에서 만들 예정이에요.
       </div>
     </div>
-  )
+  );
 }

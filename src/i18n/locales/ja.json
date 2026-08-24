@@ -1,0 +1,43 @@
+{
+  "auth": {
+    "divider": "または",
+    "google": "Googleで続ける",
+    "kakao": "Kakaoで続ける"
+  },
+  "login": {
+    "subtitle": "ログインして続ける",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "you@example.com",
+    "emailRequired": "メールアドレスを入力してください。",
+    "emailInvalid": "正しいメールアドレスを入力してください。",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "********",
+    "passwordRequired": "パスワードを入力してください。",
+    "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。",
+    "oauthFailed": "ソーシャルログインに失敗しました。もう一度お試しください。",
+    "submit": "ログイン",
+    "submitting": "ログイン中...",
+    "noAccountPrompt": "アカウントをお持ちでないですか?",
+    "signUpLink": "新規登録"
+  },
+  "signup": {
+    "subtitle": "新しいアカウントを作成",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "you@example.com",
+    "emailRequired": "メールアドレスを入力してください。",
+    "emailInvalid": "正しいメールアドレスを入力してください。",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "8文字以上",
+    "passwordTooShort": "パスワードは8文字以上で入力してください。",
+    "confirmPasswordLabel": "パスワード（確認）",
+    "confirmPasswordPlaceholder": "********",
+    "confirmPasswordRequired": "もう一度パスワードを入力してください。",
+    "passwordMismatch": "パスワードが一致しません。",
+    "emailTaken": "このメールアドレスは既に登録されています。",
+    "failed": "会員登録に失敗しました。",
+    "submit": "登録する",
+    "submitting": "登録中...",
+    "haveAccountPrompt": "すでにアカウントをお持ちですか?",
+    "loginLink": "ログイン"
+  }
+}

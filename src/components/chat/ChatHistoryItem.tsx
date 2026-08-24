@@ -1,10 +1,10 @@
-import { NavLink } from 'react-router-dom'
-import { cn } from '../../lib/utils'
-import type { ChatSummary } from '../../types/chat'
+import { NavLink } from 'react-router-dom';
+import { cn } from '../../lib/utils';
+import type { ChatSummary } from '../../types/chat';
 
 interface ChatHistoryItemProps {
-  chat: ChatSummary
-  onNavigate?: () => void
+  chat: ChatSummary;
+  onNavigate?: () => void;
 }
 
 export function ChatHistoryItem({ chat, onNavigate }: ChatHistoryItemProps) {
@@ -21,5 +21,5 @@ export function ChatHistoryItem({ chat, onNavigate }: ChatHistoryItemProps) {
     >
       {chat.title}
     </NavLink>
-  )
+  );
 }
